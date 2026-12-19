@@ -1,0 +1,2 @@
+# stock-ta-app
+stock
